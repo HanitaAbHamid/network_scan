@@ -13,7 +13,6 @@ Automated host discovery and port-auditing utility built on Ubuntu Linux. Design
 * `network.php` — Apache2-hosted telemetry dashboard
 * `config.example` — Sample environment configuration variables
 * `screenshots/` — Dashboard and terminal verification captures
-* `docs/` — Detailed technical write-up and architecture appendix
 
 ## Quick Start
 1. Clone the repository onto an Ubuntu Linux host:
